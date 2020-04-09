@@ -3,6 +3,7 @@ The [old wiki](https://wiki-bioinformatics.crick.ac.uk/wiki/doku.php) is a bit o
 
 # Topics
 ## Analysis
-## [Data](data)
+## [Data](Data)
 ## Programming
+## [Camp](Camp)
 
