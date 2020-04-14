@@ -1,5 +1,5 @@
 ## Storage Utilization
-To get an overview of amount of stage taken up by project work
+To get an overview of amount of space taken up by project work
 ```bash
 module load babstools
 babstools space
