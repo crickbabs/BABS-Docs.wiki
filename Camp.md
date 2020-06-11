@@ -1,5 +1,5 @@
 ## Storage Utilization
-To get an overview of amount of stage taken up by project work
+To get an overview of amount of space taken up by project work
 ```bash
 module load babstools
 babstools space
@@ -9,6 +9,7 @@ For the `outputs` directory
 ```bash
 du -d 2 -h /camp/stp/babs/outputs | sort -h
 ```
+
 
 ## Delivering Results
 ### Web Results
@@ -38,3 +39,15 @@ RewriteRule . - [F]
 
 in the `.htaccess` file - this will redirect any public access on the
 server beginning with the letters 'shiny' to a permission-denied page.
+=======
+## Accessing babs and int nodes
+
+`ssh` key pair must be created to access nodes from a login node. Create the key-pair on a CAMP login node and add it to the authorised keys list. Don't use a password to create the key.
+
+See [X11 section of HPC wiki](https://wiki.thecrick.org/display/HPC/Graphical+Display+-+Visualisation) for more details.
+
+```bash
+ssh-keygen
+cat ~/.ssh/id_rsa.pub >> ~/.ssh/authorized_keys
+```
+
