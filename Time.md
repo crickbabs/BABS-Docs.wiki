@@ -69,3 +69,37 @@ charged, as there is no way to infer this otherwise.
 directory) from your timesheet to reduce clutter - the `.babs` file
 will remain.
 
+## Tickets
+
+As soon as scientists approach us with an idea for work, we should
+encourage them to generate a ticket so that we can charge for any work
+we do carry out, and that we are able to inform the relevant PI. The
+suggested approach is
+[https://wiki-bioinformatics.thecrick.org/~kellyg/tickets/index.php](https://wiki-bioinformatics.thecrick.org/~kellyg/tickets/index.php). We
+can limit the options they have to fill in by providing a custom URL
+with a query string appended to the the address, of the form
+`?lab=behrensa&id=kellyg&type=stats`.
+
+We can email such an address to any Crick scientist (preferred) or
+fill it out ourselves, and once they have filled it in, it sends an
+email to the scientist and the selected bioinformatician, and creates
+a precursor to the required `.babs` file we'll need later on to track
+time.
+
+You can see tickets that are currently waiting specifically for you by
+`ts tickets`. If there's only one, you can create the suggested
+project directory by `ts mkdir` - if you've a backlog of tickets, `ts
+mkdir hash=XXX` where `XXX` is enough of start of the hash shown by
+`ts tickets` to identify which one you want. It will populate this
+directory with the relevant `.babs` file, so if you are happy with the
+auto-generated path it should be all you need to get started.
+
+Similarly you can create the `.babs` file by `ts grab` - again with
+any necessary `hash=XXX` to uniquely identify which ticket. It will
+create it in the current directory, so should be used instead of
+`mkdir` when you're not happy with the default path and you've cd'ed
+to somewhere you want the project to live. You can alternatively use the
+`mkdir` option and move it afterwards.  Either way, the 'path'
+attribute in the `.babs` file will be outdated - it doesn't matter but
+you might want to edit it to reflect the actual location.
+
