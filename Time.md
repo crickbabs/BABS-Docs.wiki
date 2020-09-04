@@ -1,3 +1,4 @@
+
 ## Time recording
 
 The new system is at
@@ -92,7 +93,14 @@ project directory by `ts mkdir` - if you've a backlog of tickets, `ts
 mkdir hash=XXX` where `XXX` is enough of start of the hash shown by
 `ts tickets` to identify which one you want. It will populate this
 directory with the relevant `.babs` file, so if you are happy with the
-auto-generated path it should be all you need to get started.
+auto-generated path it should be all you need to get started. If
+there's no ticket for you, it's possible that it assigned to another
+bioinformatician. 'bioinformatics' and 'biostatistics' results in an
+email being sent to a group of people, so if you are claiming it, you
+can see it via e.g. `ts tickets USER=bioinformatics` and then claim it
+for yourself via `ts claim USER=bioinformatics hash=XXX` (hash
+optional if there's only one ticket, as usual, and you can add a
+`me=ZZZ` option to donate it to person Z.)
 
 Similarly you can create the `.babs` file by `ts grab` - again with
 any necessary `hash=XXX` to uniquely identify which ticket. It will
