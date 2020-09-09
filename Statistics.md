@@ -31,6 +31,6 @@ is dodgy.
 
 Good news is that there are valid statistical tests that can pull out
 genes supporting the hypothesised differences.  Subtly different, but
-I can advise Harshil on how to pull out any of:
+we can advise on how to pull out any of:
 
 __another example__
