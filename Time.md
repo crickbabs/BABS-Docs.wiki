@@ -143,8 +143,15 @@ template contains a makefile whose config recipe creates links to asf
 files, and auto-fills a DESCRIPTION file, so that the analysis is easy
 to turn into an R package. The 'origin' of the github is also removed,
 to prevent project-specific changes being propagated back to the
-generic template.
+generic template. So if you have a script new.sh that you always copy 
+and run on project initiation, then a repository containing that script
+and the simple makefile 
 
+```
+config:
+	./new.sh
+```
 
+will achieve this.
 
 
