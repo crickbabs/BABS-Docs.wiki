@@ -111,3 +111,40 @@ to somewhere you want the project to live. You can alternatively use the
 attribute in the `.babs` file will be outdated - it doesn't matter but
 you might want to edit it to reflect the actual location.
 
+## Templates
+
+`ts mkdir` also has the option to populate the project directory with
+a pre-existing template, defined by the project type selected when the
+ticket was created. If you want to enable this, you need to set a
+couple of environment variables in your `.bashrc` file:
+
+```
+export EMAIL=firstname.lastname@crick
+export repos_config=/full/path/to/file/described/below
+```
+
+and also create the file that contains pointers to the different
+templates.  This file needs to be of the format:
+
+```
+repo_rnaseq = git@github.com:crickbabs/RNASeq-DESeq.git
+repo_bioinf = /camp/.../my_template/.git
+```
+
+so a list of assignments of the format repo__type_ where _type_ is one
+of the types listed in
+`/camp/stp/babs/www/kellyg/public_html/LIVE/tickets/types.json` and
+the right hand side is a pointer to either a github repo or a local
+git folder. 
+
+Technical note - once the repository is cloned into the directory, if
+it contains a makefile, then `make config` is run. The above rnaseq
+template contains a makefile whose config recipe creates links to asf
+files, and auto-fills a DESCRIPTION file, so that the analysis is easy
+to turn into an R package. The 'origin' of the github is also removed,
+to prevent project-specific changes being propagated back to the
+generic template.
+
+
+
+
