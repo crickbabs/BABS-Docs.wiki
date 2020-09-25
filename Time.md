@@ -119,7 +119,7 @@ ticket was created. If you want to enable this, you need to set a
 couple of environment variables in your `.bashrc` file:
 
 ```
-export EMAIL=firstname.lastname@crick
+export EMAIL=firstname.lastname@crick.ac.uk
 export repos_config=/full/path/to/file/described/below
 ```
 
