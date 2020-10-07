@@ -111,6 +111,12 @@ to somewhere you want the project to live. You can alternatively use the
 attribute in the `.babs` file will be outdated - it doesn't matter but
 you might want to edit it to reflect the actual location.
 
+For projects with multiple timecodes, it's possible to edit the
+`.babs` file manually, so instead of `  Code: 99999` you can have
+`  Code: core=99999,grant=12345`. This will create two entries on the
+webpage, with 'core' and 'grant' being temporarily suffixed to the
+project title.
+
 ## Templates
 
 `ts mkdir` also has the option to populate the project directory with
