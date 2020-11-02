@@ -5,7 +5,7 @@ The new system is at
 `https://wiki-bioinformatics.thecrick.org/~kellyg/tickets/record.php?id=XXX`
 where you will need to change the `XXX` with your CAMP
 username. Initially it will probably have no entries, as it needs to
-be [seeded](#seeding-tour-timesheet-with-active-projects) with your active projects.
+be [seeded](#seeding-your-timesheet-with-active-projects) with your active projects.
 
 Time recording is done on a daily/weekly basis. Once up and running,
 it will remember which day you last filled in _some_ time for (not
@@ -78,7 +78,7 @@ we do carry out, and that we are able to inform the relevant PI. The
 suggested approach is
 [https://wiki-bioinformatics.thecrick.org/~kellyg/tickets/index.php](https://wiki-bioinformatics.thecrick.org/~kellyg/tickets/index.php). We
 can limit the options they have to fill in by providing a custom URL
-with a query string appended to the the address, of the form
+with a query string appended to the address, of the form
 `?lab=behrensa&id=kellyg&type=stats`.
 
 We can email such an address to any Crick scientist (preferred) or
