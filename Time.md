@@ -66,6 +66,14 @@ in that directory, and tell the database that it exists. It's
 important to change the `XXXXX` to the relevant code that should be
 charged, as there is no way to infer this otherwise.
 
+If you would like to record time for a custom or development based project
+you can create a folder that mimics the directory structure of a standard
+project like below, `cd` into it and use `ts init code=10002`:
+
+```bash
+/camp/stp/babs/working/<USERNAME>/projects/babs/<YOUR.NAME>/<PROJECT_NAME>/
+```
+
 `ts toggle` will hide/show the project (in your current working
 directory) from your timesheet to reduce clutter - the `.babs` file
 will remain.
